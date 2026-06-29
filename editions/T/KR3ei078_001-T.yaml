@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3ei078/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 胎產新書
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ei078.xml
+hash: sha256:1110d6a50c01f449655720bf79d04c39ebe94c14d7fa2a7aa309d336be2d9a26
