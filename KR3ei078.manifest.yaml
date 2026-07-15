@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ei078/v1
 canonical_location: https://kanripo.org/bkk/KR3ei078/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 胎產新書
   identifiers:
@@ -21,4 +21,4 @@ assets:
     filename: KR3ei078_001.yaml
     hash: sha256:1110d6a50c01f449655720bf79d04c39ebe94c14d7fa2a7aa309d336be2d9a26
 table_of_contents: []
-hash: sha256:3487532839475ab465734be5afc25330e3c807b6af40c9ef2206ba0cfdb1c611
+hash: sha256:0a9c910ebbb061c7e38210f947d2b35c667a670352541eb8efa8db6a9f06ca5e
